@@ -32,4 +32,4 @@ Everything the engine adds to the editor lives in one menu:
 
 ---
 
-[Home](Home)
+[Contents](Home) | Next: [Apps and views](02-Apps-and-Views)

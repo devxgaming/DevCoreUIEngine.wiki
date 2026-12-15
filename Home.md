@@ -47,6 +47,59 @@ buttons of the pad in your hands:
 
 ![The settings opened with Start, the d-pad on the window mode](images/07-gamepad-settings.png)
 
+## Made with DevCore UI Engine
+
+**[Market Master Simulator](https://store.steampowered.com/app/3088790/)** by 3B Bros, on Steam. The game's HUD,
+panels and in-game screens are made with DevCore UI Engine, like the factory's production screen below.
+
+![Market Master Simulator: the factory's production screen, a DevCore UI page in the game](images/made-market-master.png)
+
+## Contents
+
+### Start here
+
+- [Getting started](01-Getting-Started)
+- [Apps and views](02-Apps-and-Views)
+- [Engine Settings](03-Engine-Settings)
+
+### Building a UI
+
+- [Components](04-Components)
+- [Conditions and lists](05-Conditions-and-Lists)
+- [Reactivity](06-Reactivity)
+- [Game code](07-Game-Code)
+
+### Looks
+
+- [Styling](08-Styling)
+- [Styling controls](09-Styling-Controls)
+- [Control examples](10-Control-Examples)
+
+### Players and languages
+
+- [Input](11-Input)
+- [Text and languages](12-Text-and-Languages)
+- [Locales](13-Locales)
+
+### Content
+
+- [Icons and SVG](14-Icons-and-SVG)
+- [World UI and Unity content](15-World-UI-and-Unity-Content)
+- [Audio](16-Audio)
+
+### Keeping it fast
+
+- [Performance](17-Performance)
+- [Recipes](18-Recipes)
+
+### Working with it
+
+- [Editor tools](19-Editor-Tools)
+- [Platforms and builds](20-Platforms)
+- [API reference](21-API-Reference)
+- [Benchmarks](22-Benchmarks)
+- [Questions and answers](23-FAQ)
+
 ## Licence
 
 DevCore UI Engine is licensed under the
@@ -295,10 +348,37 @@ The Lao and Burmese word lists carry their own notices (from ICU's LICENSE file)
 The table of named character references of DevCore UI Engine (&amp;, &copy; ...) is converted from the table in the
 HTML Living Standard: https://html.spec.whatwg.org/multipage/named-characters.html
 
-    © WHATWG (Apple, Google, Mozilla, Microsoft).
-    Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
-    https://creativecommons.org/licenses/by/4.0/
-    Changed: converted into a C# table.
+The WHATWG licenses the portions of its Living Standards that are incorporated into source code under the BSD 3-Clause
+License (WHATWG IPR Policy, 7.1.1: https://whatwg.org/ipr-policy). Changed: converted into a C# table.
+
+    Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are
+    met:
+
+    1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+
+    2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+
+    3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+    A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+    LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+    DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+    THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+    (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+    OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 -----------------------------------------------------------------------------------------------------------------------
