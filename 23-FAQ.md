@@ -24,9 +24,10 @@ From the Unity Asset Store: sign in to the Unity editor with the account that bo
 ([Getting started](01-Getting-Started)).
 
 **What comes in the package?**
-The engine, the VS Code extension for `.dcue` files, and a starter in `Assets/DevCoreUIEngine`: a ready app on the
-screen, an app on a panel in the world, their texts in `Locales`, and the scene `Demo.unity` that shows both.
-**Tools → DevCore → Create App** makes a new app whenever you need one.
+The engine and the VS Code extension for `.dcue` files, nothing else: no app or scene is imported into your
+project. You make your first app from the Welcome window (**Create an app**) or from **Tools → DevCore → Create App**:
+it goes into a folder you pick, is compiled and put in the open scene, with a starter page and its texts in seven
+languages to build on. Make more apps the same way whenever you need one.
 
 **Which Unity version?**
 Unity 6000.3 (8f1 or later), with the Input System package. We also check the engine in Unity 6000.6.

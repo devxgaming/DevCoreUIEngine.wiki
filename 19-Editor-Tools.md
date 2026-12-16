@@ -39,8 +39,7 @@ Burst, the Unity modules the engine uses, the render pipeline, the components, a
 that needs something has a button that puts it right, and **Set up everything** does all of them at once. **Check
 again** looks at the project again.
 
-On the right are places to start: open the demo scene (or import the starter app and the demo when they aren't in
-the project yet), create an app, open the Live Preview, or read the documentation. Tick **Don't show this again**
+On the right are places to start: create an app, open the Live Preview, or read the documentation. Tick **Don't show this again**
 to stop it opening with the editor.
 
 The window itself is an HTML and CSS page drawn by the engine.

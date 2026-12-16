@@ -40,8 +40,8 @@ folder is needed, and a locale's texts are made the first time it's shown.
 
 One language is shown by every app at once, so a game keeps its texts in one shared folder:
 `Assets/DevCoreUIEngine/Locales`, or the one **Locales Folder** names in [Engine Settings](03-Engine-Settings#locales).
-A new app writes its texts there, and the locale editor opens it first. The starter app that **Create App** and the
-Welcome window bring has its texts there in seven languages.
+A new app writes its texts there, and the locale editor opens it first. The starter app that **Create App** makes (from the
+Tools menu or the Welcome window) has its texts there in seven languages.
 
 A `Locales` folder inside an app's folder, or inside a folder of components (one with a `devcore-ui.json`), is
 compiled too, and the same locale's texts of all of them add up. So a part of the game that brings its own texts can
