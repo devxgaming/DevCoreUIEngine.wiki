@@ -47,12 +47,6 @@ buttons of the pad in your hands:
 
 ![The settings opened with Start, the d-pad on the window mode](images/07-gamepad-settings.png)
 
-## Made with DevCore UI Engine
-
-**[Market Master Simulator](https://store.steampowered.com/app/3088790/)** by 3B Bros, on Steam. The game's HUD,
-panels and in-game screens are made with DevCore UI Engine, like the factory's production screen below.
-
-![Market Master Simulator: the factory's production screen, a DevCore UI page in the game](images/made-market-master.png)
 
 ## Contents
 
